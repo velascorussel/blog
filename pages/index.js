@@ -9,7 +9,25 @@ export default function Home() {
         <title>{siteTitle}</title>
       </Head>
       <section className={utilStyles.headingMd}>
-        <p>Hi, I'm russel my hobbies are playing basketball and volleyball, my favorite song is panata from tothapi, my favorite food is ginisang ampalaya and 5 years from now i can see myself wearing an army uniform finally fulfilling my dream. </p>
+        <p>10 Things That Require Zero Talent</p>
+
+        <section>
+          <ul>
+            <li>being On Time</li>
+            <li>Making An Effort</li>
+            <li>Being High Energy</li>
+            <li>Having Positive Attitude</li>
+            <li>Being Passionate</li>
+            <li>Using Good Body Language</li>
+            <li>Being Coachable</li>
+            <li>Doing A Little Extra</li>
+            <li>Being Prepared</li>
+            <li>Having A Strong Work Ethic</li>
+          </ul>
+          
+        </section>
+
+
         <p>
           (This is a sample website - you’ll be building a site like this on{' '}
           <a href="https://nextjs.org/learn">our Next.js tutorial</a>.)
